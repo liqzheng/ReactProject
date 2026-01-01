@@ -1,0 +1,59 @@
+.student-list {
+  padding: 20px;
+}
+
+.student-list h1 {
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.table-container {
+  overflow-x: auto;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  border-radius: 8px;
+}
+
+.student-list table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+}
+
+.student-list thead {
+  background-color: #f8f9fa;
+}
+
+.student-list th {
+  padding: 12px;
+  text-align: left;
+  font-weight: 600;
+  color: #495057;
+  border-bottom: 2px solid #dee2e6;
+}
+
+.student-list td {
+  padding: 10px 12px;
+  border-bottom: 1px solid #dee2e6;
+}
+
+.student-list tbody tr:hover {
+  background-color: #f8f9fa;
+}
+
+.student-list .loading,
+.student-list .error {
+  padding: 40px;
+  text-align: center;
+  font-size: 18px;
+}
+
+.student-list .error {
+  color: #dc3545;
+}
+
+.table-info {
+  margin-top: 15px;
+  color: #6c757d;
+  font-size: 14px;
+}
+

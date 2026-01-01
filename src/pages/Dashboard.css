@@ -1,0 +1,50 @@
+.dashboard {
+  padding: 20px;
+}
+
+.dashboard h1 {
+  margin-bottom: 30px;
+  color: #333;
+  text-align: center;
+}
+
+.charts-container {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  align-items: center;
+}
+
+.chart-card {
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  width: 100%;
+  max-width: 900px;
+}
+
+.chart-card h2 {
+  margin-bottom: 15px;
+  color: #495057;
+  font-size: 20px;
+  text-align: center;
+}
+
+.dashboard .loading,
+.dashboard .error {
+  padding: 40px;
+  text-align: center;
+  font-size: 18px;
+}
+
+.dashboard .error {
+  color: #dc3545;
+}
+
+@media (max-width: 768px) {
+  .chart-card {
+    padding: 15px;
+  }
+}
+

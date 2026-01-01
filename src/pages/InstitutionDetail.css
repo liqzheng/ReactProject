@@ -1,0 +1,92 @@
+.institution-detail {
+  padding: 20px;
+}
+
+.institution-detail .header-section {
+  margin-bottom: 30px;
+}
+
+.back-btn {
+  padding: 8px 16px;
+  background-color: #6c757d;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+  margin-bottom: 20px;
+  transition: background-color 0.2s;
+}
+
+.back-btn:hover {
+  background-color: #5a6268;
+}
+
+.institution-detail h1 {
+  margin-bottom: 15px;
+  color: #333;
+}
+
+.institution-info {
+  background-color: #f8f9fa;
+  padding: 15px;
+  border-radius: 8px;
+  margin-top: 10px;
+}
+
+.institution-info p {
+  margin: 5px 0;
+  color: #495057;
+}
+
+.table-container {
+  overflow-x: auto;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  border-radius: 8px;
+}
+
+.institution-detail table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+}
+
+.institution-detail thead {
+  background-color: #f8f9fa;
+}
+
+.institution-detail th {
+  padding: 12px;
+  text-align: left;
+  font-weight: 600;
+  color: #495057;
+  border-bottom: 2px solid #dee2e6;
+}
+
+.institution-detail td {
+  padding: 10px 12px;
+  border-bottom: 1px solid #dee2e6;
+}
+
+.institution-detail tbody tr:hover {
+  background-color: #f8f9fa;
+}
+
+.institution-detail .loading,
+.institution-detail .error,
+.institution-detail .no-students {
+  padding: 40px;
+  text-align: center;
+  font-size: 18px;
+}
+
+.institution-detail .error {
+  color: #dc3545;
+}
+
+.table-info {
+  margin-top: 15px;
+  color: #6c757d;
+  font-size: 14px;
+}
+
